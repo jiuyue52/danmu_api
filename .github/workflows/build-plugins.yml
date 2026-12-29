@@ -24,9 +24,9 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  GIST_ID: efef37c0c3d7962d44fc02926e911362
-  GIST_OWNER: huangxd-
-  LOON_SCRIPT_URL: https://gist.githubusercontent.com/huangxd-/efef37c0c3d7962d44fc02926e911362/raw/danmu-loon.js
+  GIST_ID: bc7f20d5081e0b8fc277414541c2a1e0
+  GIST_OWNER: jiuyue
+  LOON_SCRIPT_URL: https://gist.githubusercontent.com/jiuyue52/bc7f20d5081e0b8fc277414541c2a1e0/raw/danmu-loon.js
 
 jobs:
   build-and-upload:
